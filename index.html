@@ -1,52 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Spooky Portal 🎃</title>
-  <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nobody Is Home | Turn off the light</title>
+<meta name="description" content="A Halloween shop page where the doorbell keeps ringing, the sweets run out, and somebody turns off the light and lies on the floor as you scroll.">
+<link rel="icon" href="img/ghost.webp">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <audio id="bgMusic" src="assets/bg.mp3" loop></audio>
-  <audio id="whisper" src="assets/whisper.mp3" preload="auto"></audio>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Nobody Is Home</a>
+  <nav aria-label="Main"><a href="#make">Door</a><a href="#menu">Spooky</a><a href="#about">Dog</a><a href="#find">Teeth</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="moo"></div><div class="bts" aria-hidden="true"><svg viewBox="0 90 400 190"><path d="M200 170Q186 150 176 128L170 164Q110 120 30 150Q70 170 72 220Q110 190 134 230Q160 210 200 260Q240 210 266 230Q290 190 328 220Q330 170 370 150Q290 120 230 164L224 128Q214 150 200 170Z" fill="#24123f"/><circle cx="184" cy="184" r="7" fill="#b7f34a"/><circle cx="216" cy="184" r="7" fill="#b7f34a"/></svg><svg viewBox="0 90 400 190"><path d="M200 170Q186 150 176 128L170 164Q110 120 30 150Q70 170 72 220Q110 190 134 230Q160 210 200 260Q240 210 266 230Q290 190 328 220Q330 170 370 150Q290 120 230 164L224 128Q214 150 200 170Z" fill="#24123f"/><circle cx="184" cy="184" r="7" fill="#b7f34a"/><circle cx="216" cy="184" r="7" fill="#b7f34a"/></svg><svg viewBox="0 90 400 190"><path d="M200 170Q186 150 176 128L170 164Q110 120 30 150Q70 170 72 220Q110 190 134 230Q160 210 200 260Q240 210 266 230Q290 190 328 220Q330 170 370 150Q290 120 230 164L224 128Q214 150 200 170Z" fill="#24123f"/><circle cx="184" cy="184" r="7" fill="#b7f34a"/><circle cx="216" cy="184" r="7" fill="#b7f34a"/></svg><svg viewBox="0 90 400 190"><path d="M200 170Q186 150 176 128L170 164Q110 120 30 150Q70 170 72 220Q110 190 134 230Q160 210 200 260Q240 210 266 230Q290 190 328 220Q330 170 370 150Q290 120 230 164L224 128Q214 150 200 170Z" fill="#24123f"/><circle cx="184" cy="184" r="7" fill="#b7f34a"/><circle cx="216" cy="184" r="7" fill="#b7f34a"/></svg></div>
+  <h1><span><i>Nobody</i></span> <span><i>is home</i></span></h1>
+  <svg class="st" viewBox="0 0 1600 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 260V150L120 70L240 150V120H330V60L430 0L530 60V150H640V110L740 40L840 110V170H1000V130L1090 70L1180 130V170H1330V100L1440 30L1550 100V150H1600V260Z" fill="#24123f"/><g fill="#ffd84a"><path d="M100 150h40v46h-40zM400 80h50v56h-50zM720 120h40v46h-40zM1070 144h40v40h-40zM1420 110h40v50h-40z"/></g></svg>
+  <div class="big"><img src="img/ghost.webp" alt="A small ghost made from a sheet" width="424" height="518"></div>
+  <div class="say"><p>Six things for one night in October, and one plan for when the sweets are gone.</p><a class="btn" href="#menu">Come in</a></div>
+</div></section>
 
-  <div class="fog-overlay"></div>
-  <div id="lightning"></div>
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="hl"><rect width="600" height="600" rx="40"/></clipPath><clipPath id="dr"><rect x="130" y="80" width="240" height="430"/></clipPath></defs><g clip-path="url(#hl)"><rect width="600" height="600" fill="#c08bff"/><path d="M0 60H600M0 140H600M0 220H600M0 300H600M0 380H600M0 460H600" stroke="#b27bf5" stroke-width="22"/><rect y="506" width="600" height="94" fill="#8a4f2c"/><rect x="112" y="62" width="276" height="450" fill="#fdf8ff"/><rect x="130" y="80" width="240" height="430" fill="#24123f"/><g clip-path="url(#dr)"><circle cx="320" cy="140" r="30" fill="#ffd84a"/><g id="v0"><g transform="translate(110 214) scale(.72)"><path d="M80 350Q70 60 200 56Q330 60 320 350L290 322L256 352L226 322L200 352L172 322L144 352L112 322Z" fill="#fff"/><circle cx="160" cy="150" r="18" fill="#24123f"/><circle cx="240" cy="150" r="18" fill="#24123f"/><ellipse cx="200" cy="196" rx="13" ry="19" fill="#24123f"/><path d="M96 260L60 300" stroke="#fff" stroke-width="26" stroke-linecap="round"/></g></g><g id="v1"><g transform="translate(114 230) scale(.68)"><path d="M196 110Q190 60 230 46" stroke="#4a8f3c" stroke-width="22" fill="none" stroke-linecap="round"/><ellipse cx="120" cy="230" rx="80" ry="108" fill="#f0760e"/><ellipse cx="280" cy="230" rx="80" ry="108" fill="#f0760e"/><ellipse cx="200" cy="230" rx="92" ry="118" fill="#ff8a1f"/><path d="M120 210L150 160L180 210ZM220 210L250 160L280 210Z" fill="#24123f"/><path d="M106 250Q200 340 294 250Q270 320 200 322Q130 320 106 250Z" fill="#24123f"/><path d="M170 283V262H196V292Z" fill="#ff8a1f"/><path d="M150 336V410M250 336V410" stroke="#4a8f3c" stroke-width="26"/></g></g><g id="v2"><g transform="translate(80 110) scale(.86 1.12)"><path d="M80 350Q70 60 200 56Q330 60 320 350L290 322L256 352L226 322L200 352L172 322L144 352L112 322Z" fill="#fff"/><circle cx="160" cy="150" r="18" fill="#24123f"/><circle cx="240" cy="150" r="18" fill="#24123f"/><path d="M126 190Q160 168 200 192Q240 168 274 190Q250 214 200 204Q150 214 126 190Z" fill="#8a4f2c"/></g></g><g id="ey" fill="#b7f34a"><circle cx="200" cy="300" r="9"/><circle cx="226" cy="300" r="9"/><circle cx="280" cy="350" r="9"/><circle cx="306" cy="350" r="9"/><circle cx="230" cy="410" r="7"/><circle cx="250" cy="410" r="7"/></g></g><g id="do"><rect x="130" y="80" width="240" height="430" fill="#ff8a1f"/><path d="M158 110H342V270H158ZM158 300H342V480H158Z" fill="#f0760e"/><circle cx="342" cy="300" r="13" fill="#ffd84a"/></g><rect x="420" y="420" width="150" height="18" rx="6" fill="#6b3a1e"/><path d="M440 438V520M550 438V520" stroke="#6b3a1e" stroke-width="13"/><g id="sw"><g transform="translate(462 372) rotate(10) scale(.62)"><path d="M-52-20L-24-6V6L-52 20ZM52-20L24-6V6L52 20Z" fill="#ff5f8f"/><circle r="28" fill="#ff5f8f"/><path d="M-20-19Q0 0-6 27M4-28Q18 0 14 24" stroke="#fff" stroke-width="6" fill="none"/></g><g transform="translate(496 366) rotate(-20) scale(.62)"><path d="M-52-20L-24-6V6L-52 20ZM52-20L24-6V6L52 20Z" fill="#b7f34a"/><circle r="28" fill="#b7f34a"/><path d="M-20-19Q0 0-6 27M4-28Q18 0 14 24" stroke="#fff" stroke-width="6" fill="none"/></g><g transform="translate(530 372) rotate(20) scale(.62)"><path d="M-52-20L-24-6V6L-52 20ZM52-20L24-6V6L52 20Z" fill="#ff8a1f"/><circle r="28" fill="#ff8a1f"/><path d="M-20-19Q0 0-6 27M4-28Q18 0 14 24" stroke="#fff" stroke-width="6" fill="none"/></g><g transform="translate(478 350) rotate(60) scale(.62)"><path d="M-52-20L-24-6V6L-52 20ZM52-20L24-6V6L52 20Z" fill="#5fc8ff"/><circle r="28" fill="#5fc8ff"/><path d="M-20-19Q0 0-6 27M4-28Q18 0 14 24" stroke="#fff" stroke-width="6" fill="none"/></g><g transform="translate(512 346) rotate(-10) scale(.62)"><path d="M-52-20L-24-6V6L-52 20ZM52-20L24-6V6L52 20Z" fill="#ffd84a"/><circle r="28" fill="#ffd84a"/><path d="M-20-19Q0 0-6 27M4-28Q18 0 14 24" stroke="#fff" stroke-width="6" fill="none"/></g><g transform="translate(496 328) rotate(30) scale(.62)"><path d="M-52-20L-24-6V6L-52 20ZM52-20L24-6V6L52 20Z" fill="#c08bff"/><circle r="28" fill="#c08bff"/><path d="M-20-19Q0 0-6 27M4-28Q18 0 14 24" stroke="#fff" stroke-width="6" fill="none"/></g></g><path d="M436 366H556Q550 420 496 420Q442 420 436 366Z" fill="#5fc8ff"/><g id="bl"><path d="M438 70H574V150H480L452 176V150H438Z" fill="#fff"/><text x="506" y="122" text-anchor="middle" font-size="32" fill="#24123f">Ding!</text></g><rect id="dk" width="600" height="600" fill="#140728"/><g id="pe"><path d="M60 560H250" stroke="#b7f34a" stroke-width="44" stroke-linecap="round"/><path d="M250 548L330 540M250 572L334 574" stroke="#5fc8ff" stroke-width="24" stroke-linecap="round"/><circle cx="40" cy="548" r="30" fill="#c98d68"/><path d="M10 546Q8 514 40 516Q56 518 64 530Q40 530 34 548Z" fill="#24123f"/><circle cx="48" cy="546" r="9" fill="#fff"/><circle cx="50" cy="544" r="4" fill="#24123f"/></g><rect id="gl" x="130" y="506" width="240" height="6" fill="#ffd84a"/></g></svg></div>
+  <div><h2>Who is it?</h2><ol id="steps">
+    <li><h3>A ghost</h3><p>Very small, very polite. Takes two.</p></li>
+    <li><h3>A pumpkin</h3><p>Cannot see. Cannot walk. Takes two.</p></li>
+    <li><h3>A tall ghost</h3><p>That is a dad. He has a moustache. He takes the last two.</p></li>
+    <li><h3>Lights off</h3><p>Get on the floor. They can see your shoes.</p></li>
+  </ol></div>
+</div></div></section>
 
-  <div class="container">
-    
-    <div class="portal-door">
-      <div class="door-left"></div>
-      <div class="door-right"></div>
-      <div class="glow"></div>
-      <button id="enterBtn">Enter the Portal</button>
-    </div>
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">For one night only</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-    <div class="portal-content" id="portalContent">
-
-      <canvas id="soulsCanvas"></canvas>
-      <div id="batsContainer"></div>
-      <img src="assets/pumpkin.gif" class="pumpkin" alt="pumpkin">
-
-      <h1 id="spellText">Welcome to The Spooky Portal</h1>
-      <p>Dare to explore the mysteries beyond...</p>
-      <button id="replayBtn">Close Portal</button>
-
-    </div>
-
-  </div>
-
-
-
-
-
-
-  <div class="cursor-glow"></div>
-
-  <script src="script.js"></script>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">The dog always tells</h2><p class="rise">You turn off every light. You lie on the floor. It is silent. Then the dog barks at the door, very happy.</p><p class="rise">The dog is called Pickle. We forgive Pickle every year.</p></div>
+  <div class="pic2 rise"><img src="img/bat.webp" alt="A dark paper bat with green eyes" width="596" height="231" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/swe.webp" alt="Five wrapped sweets in bright colours" width="565" height="477" loading="lazy"></div>
+  <div><h2 class="rise">What if I only have fruit?</h2><p class="rise">Then you are the scary house. Children will talk about you for years. Please buy the sweets.</p><p class="rise"><a class="btn" href="#menu">Get more sweets</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(17.4vw,278px)"><span style="--i:0">D</span><span style="--i:1">i</span><span style="--i:2">n</span><span style="--i:3">g</span><span style="--i:4"> </span><span style="--i:5">d</span><span style="--i:6">o</span><span style="--i:7">n</span><span style="--i:8">g</span></p><div class="wrap foot"><p>Do not breathe. They can hear breathing.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
 </body>
-
 </html>
